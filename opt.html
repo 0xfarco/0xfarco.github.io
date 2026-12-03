@@ -1,226 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="0xfarco's projects and achievements — systems programming, security tools, and web projects.">
+    <meta name="theme-color" content="#ffffff">
     <title>0xfarco - opt</title>
-    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <div class="opt">
-      <h1 class="heading">opt</h1>
+    <main class="opt">
+      <h1>opt</h1>
 
-      <!-- Achievements Section -->
-      <h2 class="subheading">Achievements</h2>
+      <h2>Achievements</h2>
       <p>
         - Achieved the highest score in the IEEE Launchpad 2024. <br>
         - Winner of the IEEE Launchpad CTF 2024. <br>
         - Winner of the μLearn illuμnate CTF 2024. <br>
       </p>
 
-      <!-- Projects Table -->
       <h2>Projects</h2>
-      <!-- ><table id="projects-table" border="1"> -->
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Project Name</th>
-              <th>Description</th>
-            </tr>
-          </thead>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Project Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="https://github.com/0xfarco/asciicrush" target="_blank" rel="noopener">Ascii Crush</a></td>
+            <td>
+              A minimalist match-3 puzzle game built in C using the raylib game framework. Inspired by classic tile-matching games, asciicrush blends retro ASCII visuals with smooth animations, sound effects, and score feedback for a modern arcade feel
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/foodfinder" target="_blank" rel="noopener">Food Finder</a></td>
+            <td>
+              A web application that displays a list of restaurants and their locations, allowing users to view detailed information for each entry. The project includes GitHub OAuth authentication, enabling users to log in and maintain a personalized wishlist of locations
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/rooster" target="_blank" rel="noopener">Rooster</a></td>
+            <td>
+              A basic web server in Rust that listens for TCP connections, parses HTTP requests, and generates appropriate HTTP responses. The server uses a thread pool to handle multiple requests concurrently, improving throughput and performance
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/letterbox" target="_blank" rel="noopener">LetterBox</a></td>
+            <td>
+              A cloud-native newsletter application built with Rust, Actix Web, and PostgreSQL. The project includes a subscription handler that manages user subscriptions, storing data asynchronously in a PostgreSQL database via SQLx. It also integrates tracing for structured logging and telemetry, enabling real-time monitoring of application performance and subscription events
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/chisel" target="_blank" rel="noopener">Chisel</a></td>
+            <td>
+              Chisel is a simple C-based tool that automates video editing by reading a CHISEL file describing input videos and timestamped chunks. It uses FFmpeg to extract and concatenate these chunks into a final video
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/shellium" target="_blank" rel="noopener">Shellium</a></td>
+            <td>
+              A simple command-line shell implemented in C. It supports executing system commands, built-in commands such as `cd`, `help`, and `exit`, and provides basic process control through forking and waiting
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/pica" target="_blank" rel="noopener">Pica</a></td>
+            <td>
+              A simple image viewer application built with SDL2 and SDL2_image that displays images (PNG, JPG) and supports zooming via keyboard and mouse wheel
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/shadex" target="_blank" rel="noopener">Shadex</a></td>
+            <td>
+              A command-line tool written in C that converts input images into their nearest ANSI 256-color palette equivalents. The color matching can be performed in either the HSL or RGB color spaces
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/virtualc3" target="_blank" rel="noopener">VirtuaLC3</a></td>
+            <td>
+              A simple emulator for the LC-3 (Little Computer 3) virtual machine, implemented in C. It can load LC-3 binary images and execute them, supporting most of the LC-3 instruction set including traps, memory-mapped I/O, and keyboard input
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/cadet" target="_blank" rel="noopener">Cadet</a></td>
+            <td>
+              A simple text editor built in C that offers essential features such as file creation, editing, and saving with a minimalist interface
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/zoomer" target="_blank" rel="noopener">Zoomer</a></td>
+            <td>
+              Zoomer captures a screenshot of the entire desktop on an X11-based system (Linux) and displays it in a window using SDL2. It supports basic interactive zoom and pan functionality with the mouse and keyboard modifiers
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/snortify" target="_blank" rel="noopener">Snortify</a></td>
+            <td>
+              A simple interactive Bash script tool that helps you generate Snort IDS rules quickly and easily from the command line
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/aestego" target="_blank" rel="noopener">Aestego</a></td>
+            <td>
+              A tool for securely hiding AES-encrypted data in images using LSB steganography
+            </td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/0xfarco/term256" target="_blank" rel="noopener">Term256</a></td>
+            <td>
+              A terminal tool to display all 256 colors supported by modern terminals
+            </td>
+          </tr>
+        </tbody>
+      </table>
 
-          <tbody>
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/asciicrush" target="_blank">
-                  Ascii Crush
-                </a>
-              </td>
-              <td>
-                A minimalist match-3 puzzle game built in C using the raylib game framework. Inspired by classic tile-matching games, asciicrush blends retro ASCII visuals with smooth animations, sound effects, and score feedback for a modern arcade feel
-              </td>
-            </tr>
+      <h2>Misc</h2>
+      <table class="data-table">
+        <tbody>
+          <tr>
+            <td><a href="https://codingchallenges.fyi/" target="_blank" rel="noopener">Coding Challenges</a></td>
+            <td>
+              - <a href="https://github.com/0xfarco/cw" target="_blank" rel="noopener">CW</a>
+              <br>
+              - <a href="https://github.com/0xfarco/jp" target="_blank" rel="noopener">JP</a>
+              <br>
+              - <a href="https://github.com/0xfarco/scissor" target="_blank" rel="noopener">Scissor</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
 
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/foodfinder" target="_blank">
-                  Food Finder
-                </a>
-              </td>
-              <td>
-                A web application that displays a list of restaurants and their locations, allowing users to view detailed information for each entry. The project includes GitHub OAuth authentication, enabling users to log in and maintain a personalized wishlist of locations
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/rooster" target="_blank">
-                  Rooster
-                </a>
-              </td>
-              <td>
-                A basic web server in Rust that listens for TCP connections, parses HTTP requests, and generates appropriate HTTP responses. The server uses a thread pool to handle multiple requests concurrently, improving throughput and performance
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/letterbox" target="_blank">
-                  LetterBox
-                </a>
-              </td>
-              <td>
-                A cloud-native newsletter application built with Rust, Actix Web, and PostgreSQL. The project includes a subscription handler that manages user subscriptions, storing data asynchronously in a PostgreSQL database via SQLx. It also integrates tracing for structured logging and telemetry, enabling real-time monitoring of application performance and subscription events
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/chisel" target="_blank">
-                  Chisel
-                </a>
-              </td>
-              <td>
-                Chisel is a simple C-based tool that automates video editing by reading a CHISEL file describing input videos and timestamped chunks. It uses FFmpeg to extract and concatenate these chunks into a final video
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/shellium" target="_blank">
-                  Shellium
-                </a>
-              </td>
-              <td>
-                A simple command-line shell implemented in C. It supports executing system commands, built-in commands such as `cd`, `help`, and `exit`, and provides basic process control through forking and waiting
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/pica" target="_blank">
-                  Pica
-                </a>
-              </td>
-              <td>
-                A simple image viewer application built with SDL2 and SDL2_image that displays images (PNG, JPG) and supports zooming via keyboard and mouse wheel
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/shadex" target="_blank">
-                  Shadex
-                </a>
-              </td>
-              <td>
-                A command-line tool written in C that converts input images into their nearest ANSI 256-color palette equivalents. The color matching can be performed in either the HSL or RGB color spaces
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/virtualc3" target="_blank">
-                  VirtuaLC3
-                </a>
-              </td>
-              <td>
-                A simple emulator for the LC-3 (Little Computer 3) virtual machine, implemented in C. It can load LC-3 binary images and execute them, supporting most of the LC-3 instruction set including traps, memory-mapped I/O, and keyboard input
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/cadet" target="_blank">
-                  Cadet
-                </a>
-              </td>
-              <td>
-                A simple text editor built in C that offers essential features such as file creation, editing, and saving with a minimalist interface
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/zoomer" target="_blank">
-                  Zoomer
-                </a>
-              </td>
-              <td>
-                Zoomer captures a screenshot of the entire desktop on an X11-based system (Linux) and displays it in a window using SDL2. It supports basic interactive zoom and pan functionality with the mouse and keyboard modifiers
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/snortify" target="_blank">
-                  Snortify
-                </a>
-              </td>
-              <td>
-                A simple interactive Bash script tool that helps you generate Snort IDS rules quickly and easily from the command line
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/aestego" target="_blank">
-                  Aestego
-                </a>
-              </td>
-              <td>
-                A tool for securely hiding AES-encrypted data in images using LSB steganography
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                <a href="https://github.com/0xfarco/term256" target="_blank">
-                  Term256
-                </a>
-              </td>
-              <td>
-                A terminal tool to display all 256 colors supported by modern terminals
-              </td>
-            </tr>
-            
-          </tbody>
-        </table>
-
-        <!-- Miscellaneous Table -->
-        <h2>Misc</h2>
-        <table class="data-table">
-          <tbody>
-            <tr>
-              <td>
-                <a href="https://codingchallenges.fyi/" target="_blank">
-                  Coding Challenges
-                </a>
-              </td>
-              <td>
-                - <a href="https://github.com/0xfarco/cw" target="_blank">
-                  CW
-                </a>
-                <br>
-                - <a href="https://github.com/0xfarco/jp" target="_blank">
-                  JP
-                </a>
-                <br>
-                - <a href="https://github.com/0xfarco/scissor" target="_blank">
-                  Scissor
-                </a>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        <!-- Back Link -->
-        <div class="back-link">
-          <a href="index.html">&larr; home</a>
-        </div>
-    </div>
-
+      <footer class="back-link">
+        <a href="index.html">&larr; home</a>
+      </footer>
+    </main>
   </body>
 </html>
-
